@@ -1,0 +1,53 @@
+{
+    "topic": "AI in the workplace",
+    "interview_type": "Research interview",
+    "research_goal": "Understand opinions and attitudes",
+    "interviewer_style": "Journalist: curious, direct, and focused on overlooked details",
+    "question_count": 3,
+    "created_at": "2026-06-06T22:15:20.429024",
+    "responses": [
+        {
+            "question": "How do you think artificial intelligence will change your daily work life in ways that people might not even consider yet?",
+            "answer": "AI will likely become a more proactive assistant, helping prioritize tasks, identify opportunities, and provide recommendations before employees even ask. This could make work more personalized and efficient, allowing people to focus more on creativity, strategy, and decision-making."
+        },
+        {
+            "question": "\"Can you elaborate on what you mean by 'AI providing recommendations before employees even ask' - how would that happen, and who decides which suggestions are given priority?\"",
+            "answer": "AI could analyze workflows, deadlines, and past work patterns to suggest actions such as prioritizing tasks, flagging risks, or recommending resources. The priority of these suggestions should be determined by organizational goals and employee needs, with human oversight to ensure recommendations remain relevant, fair, and aligned with business objectives."
+        },
+        {
+            "question": "Here's a possible follow-up question:\n\n\"Can you walk me through an actual example of how AI might flag a 'risk' in the workflow - what kind of data would it be analyzing, and how would that information be communicated to the employee or manager?\"",
+            "answer": "For example, AI could analyze project deadlines, task completion rates, and workload data to identify that a project is likely to miss a deadline. It could then notify the employee or manager through a dashboard or alert, highlighting the potential issue and suggesting actions such as reallocating resources or adjusting priorities."
+        }
+    ],
+    "adaptive_probe_notes": [
+        {
+            "answer_number": 1,
+            "notes": "Here are the answers:\n\n1. **Most interesting point**: AI will become a proactive assistant that helps prioritize tasks, identify opportunities, and provide recommendations before employees even ask.\n\n2. **Possible concern/uncertainty**: Will employees lose autonomy or control over their work if AI is providing too many suggestions and decisions?\n\n3. **Useful follow-up direction**: How might the role of managers and supervisors change as AI takes on more proactive assistant tasks?"
+        },
+        {
+            "answer_number": 2,
+            "notes": "Here are the requested points:\n\n**1. The most interesting point:**\nThe participant suggests that AI can analyze workflows and suggest actions to improve efficiency, which is a forward-thinking idea in terms of workflow optimization.\n\n**2. One possible concern or uncertainty:**\nWill human oversight be sufficient to ensure that AI recommendations remain fair and aligned with business objectives, especially as the volume and complexity of suggestions increase?\n\n**3. One useful follow-up direction:**\nTo further explore this idea, ask the participant about specific scenarios where they think AI-driven workflow analysis would be most beneficial or challenging in their organization."
+        },
+        {
+            "answer_number": 3,
+            "notes": "Here are the answers:\n\n**1. Most interesting point:** The AI system can analyze data to predict potential issues and suggest proactive solutions, allowing employees to take corrective action.\n\n**2. Possible concern or uncertainty:** Will the employee feel micromanaged or overwhelmed by receiving alerts and suggested actions from an AI system?\n\n**3. Useful follow-up direction:** How do you think this predictive capability would impact employee morale and job satisfaction? Would it make them feel more supported or anxious about being \"monitored\" by a machine?"
+        }
+    ],
+    "summary": "**Final Interview Report: AI in the Workplace**\n\n**1. Executive Summary**\n\nThis qualitative interview aimed to understand opinions and attitudes towards artificial intelligence (AI) in the workplace. The participant shared their thoughts on how AI will change daily work life, its potential benefits, and concerns regarding autonomy, control, and employee morale. Key themes emerged around AI as a proactive assistant, workflow optimization, and predictive capabilities.\n\n**2. Emerging Themes**\n\n* **AI as a Proactive Assistant**: The participant envisioned AI helping prioritize tasks, identifying opportunities, and providing recommendations before employees even ask.\n* **Workflow Optimization**: AI can analyze workflows to suggest actions improving efficiency, with human oversight to ensure fairness and alignment with business objectives.\n* **Predictive Capabilities**: AI can predict potential issues and suggest proactive solutions, allowing employees to take corrective action.\n* **Concerns and Uncertainties**: Employees may lose autonomy or feel micromanaged by receiving too many suggestions and alerts from an AI system.\n\n**3. Participant Perspective**\n\nThe participant's responses highlighted a forward-thinking approach towards AI implementation in the workplace. They emphasized the importance of human oversight and alignment with business objectives to ensure that AI recommendations remain fair and effective. The participant also acknowledged potential concerns regarding employee morale and autonomy.\n\n**4. Evidence and Key Statements**\n\n* \"AI will likely become a more proactive assistant, helping prioritize tasks, identify opportunities, and provide recommendations before employees even ask.\" (Answer 1)\n* \"The priority of these suggestions should be determined by organizational goals and employee needs, with human oversight to ensure recommendations remain relevant, fair, and aligned with business objectives.\" (Answer 2)\n* \"AI could analyze project deadlines, task completion rates, and workload data to identify that a project is likely to miss a deadline. It could then notify the employee or manager through a dashboard or alert...\" (Answer 3)\n\n**5. Overall Sentiment**\n\nThe participant's overall sentiment was positive towards AI implementation in the workplace, recognizing its potential benefits while also acknowledging concerns regarding autonomy and employee morale.\n\n**6. Interviewer Observations**\n\nThroughout the interview, the participant demonstrated a clear understanding of AI capabilities and their implications for the workplace. They provided specific examples and scenarios, highlighting both the potential benefits and challenges associated with AI-driven workflow analysis.\n\n**7. Areas of Uncertainty**\n\n* Will employees lose autonomy or feel micromanaged by receiving too many suggestions from an AI system?\n* Can human oversight be sufficient to ensure that AI recommendations remain fair and aligned with business objectives?\n\n**8. Interview Quality Assessment**\n\nThe interview was conducted in a clear and concise manner, allowing for the participant's thoughts and opinions on AI in the workplace to shine through. The interviewer effectively probed for additional information and insights, creating a comprehensive understanding of the participant's perspective.\n\n**9. Constructive Feedback**\n\nTo further explore the participant's views on AI implementation, it would be beneficial to discuss specific scenarios where they think AI-driven workflow analysis would be most beneficial or challenging in their organization.\n\n**10. Suggested Follow-up Questions**\n\n* Can you elaborate on how you envision managers and supervisors adapting to an AI-driven workplace?\n* How do you think the predictive capability of AI will impact employee morale and job satisfaction over time?",
+    "analysis": {
+        "number_of_answers": 3,
+        "statistics": {
+            "word_count": 138,
+            "average_answer_length": 46.0,
+            "longest_answer_words": 51,
+            "shortest_answer_words": 38
+        },
+        "sentiment": {
+            "label": "Neutral or mixed",
+            "score": 1,
+            "positive_words": 1,
+            "negative_words": 0
+        },
+        "response_depth": "Medium"
+    }
+}

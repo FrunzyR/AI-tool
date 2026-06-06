@@ -1,0 +1,53 @@
+{
+    "topic": "Remote work",
+    "interview_type": "Product feedback interview",
+    "research_goal": "Explore personal experiences",
+    "interviewer_style": "Journalist: curious, direct, and focused on overlooked details",
+    "question_count": 3,
+    "created_at": "2026-06-06T19:51:08.394353",
+    "responses": [
+        {
+            "question": "Can you describe a typical day in your life when working remotely, including how you manage distractions at home?",
+            "answer": "Daily, and work"
+        },
+        {
+            "question": "Can you walk me through your typical morning routine when starting work remotely - what's the first thing you do to get into \"work mode\"?",
+            "answer": "I'm drinking my coffee, im putting a video from youtube about the last news updates in programming"
+        },
+        {
+            "question": "Can you tell me, how long does it take for you to transition into focused work after checking those YouTube news updates - is it a set amount of time each day, or does it vary?",
+            "answer": "Maybe 15 minutes"
+        }
+    ],
+    "adaptive_probe_notes": [
+        {
+            "answer_number": 1,
+            "notes": "Here are my findings:\n\n**1. The most interesting point:** Working daily is a common practice among remote workers.\n\n**2. One possible concern or uncertainty:** How does working daily impact work-life balance and personal time?\n\n**3. One useful follow-up direction:** Ask for specific details on how they manage their daily workload, such as their schedule, tasks, and breaks."
+        },
+        {
+            "answer_number": 2,
+            "notes": "Here are the identified points:\n\n**1. The most interesting point:**\nThe participant is combining work and leisure activities (checking news updates) while having a coffee, indicating a relaxed attitude towards remote work.\n\n**2. One possible concern or uncertainty:**\nIs this a good way to stay informed and up-to-date in their field, or might it be a distraction from focused work?\n\n**3. One useful follow-up direction:**\nHow do you balance staying informed about industry news with maintaining productivity while working remotely?"
+        },
+        {
+            "answer_number": 3,
+            "notes": "Here are the requested points:\n\n**1. The most interesting point**: The participant's response of \"Maybe 15 minutes\" suggests that they have some experience with remote work, but it's been very brief.\n\n**2. One possible concern or uncertainty**: One concern might be how to maintain productivity and focus in a short-term remote work arrangement, where there may not be enough time to establish a routine or communicate effectively with colleagues.\n\n**3. One useful follow-up direction**: Ask the participant about their previous experience with remote work: Have they worked remotely before? What did they do during that time? How did it affect their productivity and job satisfaction?"
+        }
+    ],
+    "summary": "**Final Interview Report**\n\n**1. Executive Summary**\n\nThis qualitative interview aimed to explore personal experiences of remote work. The participant shared their daily routine, morning habits, and how they manage distractions while working from home. Notably, the participant's relaxed attitude towards remote work and brief experience with it were highlighted. The interview raised concerns about maintaining productivity, staying informed in one's field, and achieving a balance between work and personal life.\n\n**2. Emerging Themes**\n\n* **Blurred boundaries**: The participant combines work and leisure activities while working remotely, indicating a lack of separation between work and personal life.\n* **Limited experience with remote work**: The participant has brief experience with remote work, which raises concerns about establishing routines, communicating effectively with colleagues, and maintaining productivity.\n* **Informal learning habits**: The participant relies on YouTube news updates to stay informed in their field, which may be a distraction from focused work.\n\n**3. Participant Perspective**\n\nThe participant's responses suggest that they are comfortable working remotely but lack experience in managing distractions and establishing routines. They appear to prioritize staying informed about industry developments over maintaining productivity.\n\n**4. Evidence and Key Statements**\n\n* \"Daily, and work\" (Answer 1) - suggests a relaxed attitude towards remote work.\n* \"I'm drinking my coffee, im putting a video from youtube about the last news updates in programming\" (Answer 2) - highlights combining work and leisure activities while working remotely.\n* \"Maybe 15 minutes\" (Answer 3) - indicates brief experience with remote work.\n\n**5. Overall Sentiment**\n\nThe participant's responses convey a sense of comfort with remote work but also highlight concerns about productivity, distractions, and staying informed in their field.\n\n**6. Interviewer Observations**\n\n* The participant appears to be open to discussing their experiences with remote work.\n* There is some hesitation or uncertainty in providing specific details about their daily workload and routines.\n* The participant's reliance on YouTube news updates for industry information raises concerns about the validity of this approach.\n\n**7. Areas of Uncertainty**\n\n* How does working remotely impact work-life balance?\n* Can the participant effectively maintain productivity while combining work and leisure activities?\n* What is the best way to stay informed in one's field without being distracted from focused work?\n\n**8. Interview Quality Assessment**\n\nThe interview was conducted at a moderate pace, with some moments of hesitation or uncertainty from the participant. However, the conversation remained engaging, and the participant provided valuable insights into their experiences with remote work.\n\n**9. Constructive Feedback**\n\nTo improve future interviews:\n* Use more specific follow-up questions to elicit detailed responses.\n* Provide clear guidelines on recording formats (e.g., audio or video) to ensure comprehensive data collection.\n* Consider using more structured questioning approaches, such as laddering or probing, to deepen the conversation.\n\n**10. Suggested Follow-up Questions**\n\nTo further explore the participant's experiences with remote work:\n* Can you describe a particularly productive day working remotely?\n* How do you handle conflicts between maintaining productivity and staying informed in your field?\n* Would you prefer more structure or guidelines for managing distractions while working from home?",
+    "analysis": {
+        "number_of_answers": 3,
+        "statistics": {
+            "word_count": 23,
+            "average_answer_length": 7.67,
+            "longest_answer_words": 17,
+            "shortest_answer_words": 3
+        },
+        "sentiment": {
+            "label": "Neutral or mixed",
+            "score": 0,
+            "positive_words": 0,
+            "negative_words": 0
+        },
+        "response_depth": "Low"
+    }
+}
